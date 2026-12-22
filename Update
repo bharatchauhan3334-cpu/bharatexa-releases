@@ -1,0 +1,7 @@
+{
+  "latestVersionName": "1.0.2",
+  "latestBuildNumber": 2,
+  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/bharatexa-releases/releases/download/v1.0.2/app-release.apk",
+  "releaseNotes": "HSN Code support, Invoice column-shift fix, Medicine name normalizer, aur Image OCR scan.",
+  "isForceUpdate": false
+}
